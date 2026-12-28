@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Platter",
+  "version": "2.0.0",
+  "description": "A turntable for your Spotify. Put a record on instead of pressing play.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAoQTWp55kYExkoQjF6V63R/i03jFjfRheMsOAuWEHnUK3fpGDFKIe0WfSLpYstesdpeE3wU/JYScAKXDt+mCRGp3UauYkXVLwJJxOxCz9LexvMcavvte7vCZ7SJMOSEgxXBHr0TPalvRRDhzoEzkGqbjaRlCwx3slHZU9B4AUGM3jD9s0/tAgArNLSnsgRmYceMBMa0HrqrvATpFlaXVyjgRq3II1Ijv/RYuMeMhZsEv7oWLpEt+3IcmeWoJrFhVEet8fPkwH2Gj327Vxebmgs9Bif8riD3inDeYRc+8En1wVyLLqfb/htakYRQVooJtTzGn+71LKBQ5Q5IP64BWUywIDAQAB",
+  "permissions": ["identity", "storage", "system.display"],
+  "host_permissions": ["https://api.spotify.com/*", "https://accounts.spotify.com/*"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "Open Platter" },
+  "icons": { "16": "icons/16.png", "48": "icons/48.png", "128": "icons/128.png" }
+}
